@@ -1,0 +1,6 @@
+Build return code: 0
+gcc -Wall -Wextra -std=c11 -D_POSIX_C_SOURCE=200809L -g -Iinclude src/main.c src/parser.c src/builtins.c src/vfs.c src/monitor.c src/executor.c src/script.c -o myshell
+
+Test return code: 0
+bash tests/test.sh
+All basic tests passed.
